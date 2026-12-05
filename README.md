@@ -213,6 +213,8 @@ Create engaging visuals and copy for ads.
 - [Designs.ai](https://designs.ai/)
 - [MagicBrief](https://magicbrief.com/)
 
+- [Kling AI](https://kling.ai/)
+
 ---
 
 ## 20. [AI Ad Generator](https://submitaitools.org/category/best-ai-ad-generator-tools)  
@@ -223,6 +225,8 @@ Automatically generate ad variations and campaigns.
 - [Anyword](https://anyword.com/)
 - [WriteSonic](https://writesonic.com/)
 - [Albert](https://albert.ai/)
+
+- [Kling AI](https://kling.ai/)
 
 ---
 
