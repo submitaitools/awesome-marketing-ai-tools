@@ -185,6 +185,7 @@ Repurpose content across formats and platforms using AI.
 ## 17. [AI CRM Assistant](https://submitaitools.org/category/best-ai-crm-assistant-tools)  
 Use AI to manage and score leads, personalize interactions, and more.
 
+- [Autotouch AI](https://www.autotouch.ai/)
 - [Close](https://close.com/)
 - [Freshsales](https://www.freshworks.com/freshsales-crm/)
 - [Zoho CRM Plus](https://www.zoho.com/crmplus/)
